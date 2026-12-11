@@ -14,4 +14,4 @@ categories = ["simulation"]
 readme = "README.md"
 
 [dependencies]
-simple-mermaid = "0.1.1"
+simple-mermaid = "0.2.0"
