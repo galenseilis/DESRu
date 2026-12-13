@@ -13,6 +13,15 @@ cd DESRu
 cargo build
 ```
 
+## Building the documentation
+
+The Mermaid state diagram in the crate docs is generated at build time and is
+behind the optional `docs` feature. Plain `cargo build` does not require it.
+
+```bash
+cargo doc --no-deps --features docs
+```
+
 ## Before opening a pull request
 
 ```bash
