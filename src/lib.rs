@@ -36,9 +36,9 @@
 //!
 //! The SimPy Python package provides a [simple car example](https://simpy.readthedocs.io/en/latest/simpy_intro/basic_concepts.html#our-first-process ) as a first example. You can see from the following state diagram that a car immediately parks, and then alternates between parking and driving at fixed intervals of time. The duration of the car being parked is 5 units of time, while the duration of the car driving is only 2 units of time.
 //!
-//! <pre>
-#![doc = mermaid!("car_state.mmd")]
-//! </pre>
+#![cfg_attr(feature = "docs", doc = "<pre>")]
+#![cfg_attr(feature = "docs", doc = mermaid!("car_state.mmd"))]
+#![cfg_attr(feature = "docs", doc = "</pre>")]
 //!
 //! In this example we implement the same process, but using `desru`.
 //!
@@ -269,6 +269,7 @@
 // $0 IMPORTS //
 ///////////////
 
+#[cfg(feature = "docs")]
 use simple_mermaid::mermaid;
 use std::cmp::Ordering;
 use std::collections::{BinaryHeap, HashMap};

@@ -14,4 +14,10 @@ categories = ["simulation"]
 readme = "README.md"
 
 [dependencies]
-simple-mermaid = "0.2.0"
+simple-mermaid = { version = "0.2.0", optional = true }
+
+[features]
+docs = ["dep:simple-mermaid"]
+
+[package.metadata.docs.rs]
+all-features = true
